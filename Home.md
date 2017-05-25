@@ -2,10 +2,10 @@
 
 This page describes the current working plan and status of project and also lists out challenges we are facing, you are more than welcome to provide your valuable suggestions.
 
-##Goal
+## Goal
  A Portable 3D-Sonic Anemometer that can be used in external environments and can deliver result of research  level standard at a rate of 20Hz.
 
-##Target 
+## Target 
  A 2D Sonic anemometer using commercially present hardware and use ePWM module for trigger generation and eCAP for capturing output from receiver transducer.
 
 ##  Challenge
