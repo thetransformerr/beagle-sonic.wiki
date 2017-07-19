@@ -6,7 +6,7 @@ This page describes the current working plan and status of project and also list
  A Portable 3D-Sonic Anemometer that can be used in external environments and can deliver result of research  level standard at a rate of 20Hz.
 
 ## Current Target 
- A 2D Sonic anemometer using commercially present hardware and use ePWM module for trigger generation and eCAP for capturing output from receiver transducer.
+ A 2D Sonic anemometer using commercially present hardware and use ePWM module for trigger generation and PRU-DAQ for capturing output from transmitter(tx) and receiver(rx) transducer.
 
 ##  Challenge
 * Interfacing of ultrasonic and temperature sensors 
