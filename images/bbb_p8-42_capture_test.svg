@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="21cm" height="16cm" viewBox="18 -320 403 307" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <image x="97.752" y="-150.333" width="211.652" height="133.5" xlink:href="file:///home/sarnold/my_stuff/work/GSoC/sonics/diagrams/BBB_fritzing_blank.png"/>
+  <g>
+    <rect style="fill: #b3b3b3" x="286.332" y="-311.334" width="15.7895" height="36.8421"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="286.332" y="-311.334" width="15.7895" height="36.8421"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" x="287.911" y="-309.123" width="12.6316" height="4.21053"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" x="287.911" y="-304.913" width="12.6316" height="4.21053"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" x="287.911" y="-300.702" width="12.6316" height="4.21053"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" x="287.911" y="-296.492" width="12.6316" height="4.21053"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" x="287.911" y="-291.439" width="7.89474" height="2.52632"/>
+    <ellipse style="fill: #00ff00" cx="299.753" cy="-291.018" rx="0.552632" ry="0.552632"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="299.753" cy="-291.018" rx="0.552632" ry="0.552632"/>
+    <ellipse style="fill: #ffff00" cx="299.753" cy="-289.334" rx="0.552632" ry="0.552632"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="299.753" cy="-289.334" rx="0.552632" ry="0.552632"/>
+    <rect style="fill: #ffffff" x="296.595" y="-290.597" width="1.89474" height="1.68421"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" x="296.595" y="-290.597" width="1.89474" height="1.68421"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" d="M 288.963 -285.545 L 288.963,-276.334"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" d="M 291.595 -285.545 L 291.595,-276.334"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" d="M 294.227 -285.545 L 294.227,-276.334"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" d="M 296.858 -285.545 L 296.858,-276.334"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" d="M 299.49 -285.545 L 299.49,-276.334"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" d="M 302.121 -285.545 L 302.121,-276.334"/>
+    <polygon style="fill: #999999" points="283.174,-271.334 286.332,-277.65 286.332,-274.492 302.121,-274.492 302.121,-277.65 306.332,-271.334 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" points="283.174,-271.334 286.332,-277.65 286.332,-274.492 302.121,-274.492 302.121,-277.65 306.332,-271.334 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="294.753" y="-258.394">
+      <tspan x="294.753" y="-258.394">Host PC</tspan>
+    </text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="61.4186" y="-237.334" width="26.6667" height="40"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.58496; stroke: #000000" x="61.4186" y="-237.334" width="26.6667" height="40"/>
+    <rect style="fill: #b3b3b3" x="64.7519" y="-234.134" width="20" height="33.6"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.58496; stroke: #000000" x="64.7519" y="-234.134" width="20" height="33.6"/>
+    <rect style="fill: #000000" x="64.7519" y="-234.134" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="64.7519" y="-224.534" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="64.7519" y="-214.934" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="64.7519" y="-205.334" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="78.0853" y="-234.134" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="78.0853" y="-224.534" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="78.0853" y="-214.934" width="6.66667" height="3.2"/>
+    <rect style="fill: #000000" x="78.0853" y="-205.334" width="6.66667" height="3.2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="74.7519" y="-184.78">
+      <tspan x="74.7519" y="-184.78">PWR</tspan>
+      <tspan x="74.7519" y="-168.78">Strip</tspan>
+    </text>
+  </g>
+  <g>
+    <g>
+      <rect style="fill: #ffffff" x="43.252" y="-317.834" width="29.5" height="50"/>
+      <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="43.252" y="-317.834" width="29.5" height="50"/>
+    </g>
+    <g>
+      <g>
+        <ellipse style="fill: #ffffff" cx="57.502" cy="-281.584" rx="8.75" ry="7.25"/>
+        <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="57.502" cy="-281.584" rx="8.75" ry="7.25"/>
+      </g>
+      <line style="fill: none; fill-opacity:0; stroke-width: 1.524; stroke: #000000" x1="59.864" y1="-284.672" x2="59.752" y2="-278.334"/>
+      <line style="fill: none; fill-opacity:0; stroke-width: 1.524; stroke: #000000" x1="54.9894" y1="-284.658" x2="54.8774" y2="-278.32"/>
+    </g>
+    <g>
+      <g>
+        <ellipse style="fill: #ffffff" cx="57.352" cy="-303.684" rx="8.75" ry="7.25"/>
+        <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="57.352" cy="-303.684" rx="8.75" ry="7.25"/>
+      </g>
+      <line style="fill: none; fill-opacity:0; stroke-width: 1.524; stroke: #000000" x1="59.714" y1="-306.772" x2="59.602" y2="-300.434"/>
+      <line style="fill: none; fill-opacity:0; stroke-width: 1.524; stroke: #000000" x1="54.8394" y1="-306.758" x2="54.7274" y2="-300.42"/>
+    </g>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="175.252" y="-318.55" width="40.3333" height="31.8421"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="175.252" y="-318.55" width="40.3333" height="31.8421"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" d="M 175.252 -307.936 L 215.585,-307.936"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" d="M 175.252 -297.322 L 215.585,-297.322"/>
+    <rect style="fill: #ff0000" x="179.689" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="179.689" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: #ff0000" x="185.739" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="185.739" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: #ff0000" x="200.662" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="200.662" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: #ff0000" x="207.115" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="207.115" y="-314.411" width="4.03333" height="5.41316"/>
+    <rect style="fill: #ffff00" x="179.689" y="-303.903" width="6.05" height="2.22895"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="179.689" y="-303.903" width="6.05" height="2.22895"/>
+    <rect style="fill: #ffff00" x="192.192" y="-303.903" width="6.05" height="2.22895"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="192.192" y="-303.903" width="6.05" height="2.22895"/>
+    <rect style="fill: #ffff00" x="205.099" y="-303.903" width="6.05" height="2.22895"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1.6; stroke: #000000" x="205.099" y="-303.903" width="6.05" height="2.22895"/>
+    <rect style="fill: #000000" x="179.689" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="183.722" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="188.159" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="192.192" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="196.629" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="200.662" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="205.099" y="-293.076" width="2.01667" height="2.22895"/>
+    <rect style="fill: #000000" x="209.132" y="-293.076" width="2.01667" height="2.22895"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="195.419" y="-271.424">
+      <tspan x="195.419" y="-271.424">UPS</tspan>
+    </text>
+  </g>
+  <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 59.658 -303.602 C 99.5534,-303.602 140.023,-303.144 179.919,-303.144"/>
+  <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 216.388 -301.144 C 256.284,-301.144 245.632,-291.334 285.528,-291.334"/>
+  <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 59.808 -281.502 C 99.7034,-281.502 115.769,-218.853 88.7687,-217.853"/>
+  <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 60.7646 -207.911 C 13.2646,-175.91 -12.9896,-4.47928 95.8364,-44.2293"/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="396.002" cy="-250.084" rx="23.75" ry="15.25"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="396.002" cy="-250.084" rx="23.75" ry="15.25"/>
+  </g>
+  <path style="fill: none; fill-opacity:0; stroke-width: 1.9812; stroke: #000000" d="M 372.252,-250.084 A 23.75,23.75 0 1 0 419.752,-250.084"/>
+  <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 302.839 -294.479 C 329.839,-304.979 378.002,-297.334 396.002,-265.334"/>
+  <text font-size="7.90222" style="fill: #000000;text-anchor:end;font-family:sans-serif;font-style:normal;font-weight:700" x="374.252" y="-280.001">
+    <tspan x="374.252" y="-280.001">USB</tspan>
+  </text>
+  <text font-size="7.90222" style="fill: #000000;text-anchor:end;font-family:sans-serif;font-style:normal;font-weight:700" x="50.252" y="-125.696">
+    <tspan x="50.252" y="-125.696">5 VDC</tspan>
+  </text>
+  <text font-size="7.90222" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="396.002" y="-247.349">
+    <tspan x="396.002" y="-247.349">Saleae</tspan>
+  </text>
+  <path style="fill: none; fill-opacity:0; stroke-width: 1.524; stroke: #ff0000" d="M 382.752 -229.834 C 387.752,-201.334 272.752,-172.833 269.252,-143.833"/>
+  <path style="fill: none; fill-opacity:0; stroke-width: 1.524; stroke: #000000" d="M 390.752 -227.334 C 395.752,-198.833 309.752,36.6668 280.054,-23.051"/>
+  <text font-size="7.90222" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="373.925" y="-148.755">
+    <tspan x="373.925" y="-148.755">GND1</tspan>
+  </text>
+  <text font-size="7.90222" style="fill: #000000;text-anchor:end;font-family:sans-serif;font-style:normal;font-weight:700" x="336.252" y="-192.696">
+    <tspan x="336.252" y="-192.696">SIG4</tspan>
+  </text>
+</svg>
