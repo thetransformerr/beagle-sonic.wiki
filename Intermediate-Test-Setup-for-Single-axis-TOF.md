@@ -6,11 +6,21 @@
     `sudo apt-cache search linux-image` 
 Install any bone image with format like 4.4.X.X-bone-rt or 4.9.X.X-bone-rt
 
-2. change the default DTBO,with HDMI enabled i.e. disable HDMI
+2. change the default DTBO,with HDMI enabled i.e. disable HDMI.After running the beaglelogic install script as above, edit     /boot/uEnv.txt 
+        nano boot/uEnv.txt
+and disable (comment out) all of the uboot_overlay lines, e.g.,
+        ::
 
-    `nano boot/uEnv.txt`
+        ###Master Enable
+        #enable_uboot_overlays=1
+        ...
+        #uboot_overlay_pru ...
 
-    comment out the line for HDMI (video, audio)disable
+Basically comment out everything except cmdline= and uname_r=, then add these lines near the top::
+
+           # this is for uboot_overlays disabled
+           dtb=am335x-boneblack-overlay.dtb
+           cape_enable=bone_capemgr.enable_partno=cape-universalh
 3. libzmq: 
 
            sudo apt-get install libtool pkg-config build-essential autoconf automake
