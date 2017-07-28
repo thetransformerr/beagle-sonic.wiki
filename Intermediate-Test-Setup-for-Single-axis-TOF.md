@@ -1,11 +1,10 @@
 ## Dependicies:
-1.  Since newer Kernel does not support uio_pruss, we have to go with 4.4.x.x bone kernels
+1.  Since newer TI Kernel does not support uio_pruss, we have to go with bone kernels
     
     `sudo apt-get update`
 
-    `sudo apt-cache search linux-image` (use bone kernels with version like this bone-linux-image-4.4.x.x)
-    
-    `sudo apt-install linux-image-4.4.73-bone-rt-r18`
+    `sudo apt-cache search linux-image` 
+Install any bone image with format like 4.4.X.X-bone-rt or 4.9.X.X-bone-rt
 
 2. change the default DTBO,with HDMI enabled i.e. disable HDMI
 
@@ -52,6 +51,8 @@ The GPIO clock is easy to configure in software for any sample rate we want.Inst
                 cd beagle-sonic/single_axis_samples/
                 make Q=
                 ./setup.sh
+ *if setup.sh is once run after BBB boot, again running it would yield message of Device or Resource Busy, we can ignore it safely
+                
                 tmux new -s prudaq 
                 sudo ./prudaq_capture -i 0 -q 4 -f 200000 pru0.bin pru1.bin | hexdump -d -v | head
              *detach tmux with ^(Cmd/ctrl)+B+D
