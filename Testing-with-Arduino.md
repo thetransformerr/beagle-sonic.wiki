@@ -8,7 +8,30 @@ Specifically only Arduino is not required we can do this with any suitable Micro
 1. Get Arduino app, from arduino.cc and any arduino board, like arduino Uno, and once app is installed paste this simple code into new sketch then verify/compile and upload it to board.
 Here we create two outputs from Pin 7 & Pin 6 , 7 works here as tx simulator and 6 as rx  simulator.They output wave at rate of 12 kHz.
 
-     `SOme Code trying to be HERE`
+        void setup() {
+
+          pinMode(7, OUTPUT); 
+          pinMode(6,OUTPUT);} 
+        void loop() {
+          digitalWrite(7, LOW);
+          digitalWrite(6, LOW);
+        for (int counter = 0; counter < 4; counter++) {
+          digitalWrite(7, HIGH);
+          delayMicroseconds(41);
+          digitalWrite(7, LOW); 
+          delayMicroseconds(41); }
+        for (int i = 0; i < 4; i++) {
+          digitalWrite(7, LOW);
+          digitalWrite(6,LOW);
+          delayMicroseconds(41);
+          digitalWrite(7, HIGH);
+          digitalWrite(6,HIGH); 
+          delayMicroseconds(41); }
+        for(int i=0;i<10;i++){
+          analogWrite(6,127-i);
+          delayMicroseconds(82);}
+          delay(500);}
+
 
 
 2. connect the circuit as shown in this diagram, before plugging in any live input ensure boards are in ON state
