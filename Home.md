@@ -13,6 +13,7 @@ Since speed of sound can be determined using temperature and some assumption for
 
 ## Current Level
 Currently I have completed the software for 2D axis and 1D axis , where the 2D axis reads the samples for x and y axis transducers and temperature through the LM-35 using PRU and PRUDAQ.The testing for 1D was completed using Arduino which is described here.
+
 For 2D axis the testing can be done for modules as described here.
 Currently the program provides result in interval of every 2s.
 
@@ -22,6 +23,7 @@ Currently the program provides result in interval of every 2s.
 
 Create a robust circuit and model that can be used outside for actual wind speed measurement.
 Since the project was built upon the BeagleBone Black Wireless, we can create a network such that the one Beaglebone acts as central node and collects speed measurement wirelessly from other boards.
+
 Find a method to create a circuit to implement the measurement of time of flight and speed of sound without using the temperature and humidity reading, the one I proposed in the beginning of this project in my proposal.
 
 ## Development Phase:
