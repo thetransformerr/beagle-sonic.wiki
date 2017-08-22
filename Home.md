@@ -21,10 +21,11 @@ Currently the program provides result in interval of every 2s.
 
 ## Future Target:
 
-Create a robust circuit and model that can be used outside for actual wind speed measurement.
-Since the project was built upon the BeagleBone Black Wireless, we can create a network such that the one Beaglebone acts as central node and collects speed measurement wirelessly from other boards.
+* Create a robust circuit and model that can be used outside for actual wind speed measurement.
 
-Find a method to create a circuit to implement the measurement of time of flight and speed of sound without using the temperature and humidity reading, the one I proposed in the beginning of this project in my proposal.
+* Since the project was built upon the BeagleBone Black Wireless, we can create a network such that the one Beaglebone acts as central node and collects speed measurement wirelessly from other boards.
+
+* Find a method to create a circuit to implement the measurement of time of flight and speed of sound without using the temperature and humidity reading, the one I proposed in the beginning of this project in my proposal.
 
 ## Development Phase:
 I would be actively contributing to this project until we achieve the first two future targets listed above, that might involve next two months once GSOC-2017 finishes.
