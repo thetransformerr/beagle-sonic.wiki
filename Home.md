@@ -2,7 +2,8 @@
 
 This page summarises the progress made during the GSOC-2017 and the future prospects of the project. 
 
-##Sonic Anemometer:
+## Sonic Anemometer:
+
 Anemometer is a device that can measure the wind speed using different types of techniques, one of them involves use of ultrasonic sound waves, known as Sonic Anemometer.In this type, we use Ultrasonic transducers that can transmit and receive waves.Time taken by Sound wave to travel the distance between transmitter and receiver is measured and hence speed of wave along that axis is determined, which actually is the vector sum of speed of sound and speed of wind.
 
 Since speed of sound can be determined using temperature and some assumption for humidity, we can therefore find speed of wind.
@@ -17,17 +18,17 @@ Currently the program provides result in interval of every 2s.
 
 
 
-##Future Target:
+## Future Target:
 
 Create a robust circuit and model that can be used outside for actual wind speed measurement.
 Since the project was built upon the BeagleBone Black Wireless, we can create a network such that the one Beaglebone acts as central node and collects speed measurement wirelessly from other boards.
 Find a method to create a circuit to implement the measurement of time of flight and speed of sound without using the temperature and humidity reading, the one I proposed in the beginning of this project in my proposal.
 
-##Development Phase:
+## Development Phase:
 I would be actively contributing to this project until we achieve the first two future targets listed above, that might involve next two months once GSOC-2017 finishes.
 
 
-##Importance of this project:
+## Importance of this project:
 
 If we compare the final cost of our project to commercially available , there is a huge huge difference, therefore once we complete this project at standard level, it can prove very useful to all amateurs, students and anyone interested in weather science.
 
