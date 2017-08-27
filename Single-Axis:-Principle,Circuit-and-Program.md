@@ -1,6 +1,7 @@
 ## Principle:
 
 Here we would be using PWM module to generate pulse of 40 kHz wave, one of the two PRU, PRU0 provides the clock for PRU-DAQ, which samples the output from sensors.The following diagram explains the flow of data in software:
+![Data Flow in Software](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-27%20at%2012.39.01%20PM.png)
 
 
 ### TOF determination:
