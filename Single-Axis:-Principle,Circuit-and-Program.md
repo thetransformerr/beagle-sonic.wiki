@@ -12,7 +12,7 @@ This method is better over other methods like threshold method because it can ha
 
 Below Image depicts the result of correlation b/w tx, rx wave.
 
-![wave](![wave](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-27%20at%202.12.03%20PM.png))
+![wave](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-27%20at%202.12.03%20PM.png)
 
 ### Circuit For Testing:
 
