@@ -11,7 +11,8 @@ For Time Of Flight(TOF), i.e. time taken by wave for travelling distance between
 This method is better over other methods like threshold method because it can handle disturbances and noise in waves sampled by ADC, for better results we can combine it with Fast Fourrier Transformation(FFT).
 
 Below Image depicts the result of correlation b/w tx, rx wave.
-![waveform](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-27%20at%202.06.43%20PM.png)
+
+![wave](![wave](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-27%20at%202.12.03%20PM.png))
 
 ### Circuit For Testing:
 
