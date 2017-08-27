@@ -11,8 +11,8 @@ For Time Of Flight(TOF), i.e. time taken by wave for travelling distance between
 This method is better over other methods like threshold method because it can handle disturbances and noise in waves sampled by ADC, for better results we can combine it with Fast Fourrier Transformation(FFT).
 
 Below Image depicts the result of correlation b/w tx, rx wave.
+![waveform](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-27%20at%202.06.43%20PM.png)
 
 ### Circuit For Testing:
 
 Since designing the circuit was not the first preference during the project, as for most of the time we focused on method for TOF determination, however for testing purpose, I have used two circuits, first one is using Arduino uno, in this method we try to establish the validity of TOF result obtained from correlation method and in second circuit we check using oscilloscope if the PWM module is working as expected.Another circuit that is ideal, but not tried by me, is also attached here, which I plan to implement after GSOC.
-
