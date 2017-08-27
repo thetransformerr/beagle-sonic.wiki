@@ -1,3 +1,17 @@
 ## Principle:
 
-Here we would be using PWM module to generate 
+Here we would be using PWM module to generate pulse of 40 kHz wave, one of the two PRU, PRU0 provides the clock for PRU-DAQ, which samples the output from sensors.The following diagram explains the flow of data in software:
+
+
+### TOF determination:
+
+For Time Of Flight(TOF), i.e. time taken by wave for travelling distance between tx and rx sensors, We are using correlation method, which basically finds the similarity between the two waves and hence report the time difference between transmitted wave and received wave.
+
+This method is better over other methods like threshold method because it can handle disturbances and noise in waves sampled by ADC, for better results we can combine it with Fast Fourrier Transformation(FFT).
+
+Below Image depicts the result of correlation b/w tx, rx wave.
+
+### Circuit For Testing:
+
+Since designing the circuit was not the first preference during the project, as for most of the time we focused on method for TOF determination, however for testing purpose, I have used two circuits, first one is using Arduino uno, in this method we try to establish the validity of TOF result obtained from correlation method and in second circuit we check using oscilloscope if the PWM module is working as expected.Another circuit that is ideal, but not tried by me, is also attached here, which I plan to implement after GSOC.
+
