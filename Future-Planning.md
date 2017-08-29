@@ -7,7 +7,7 @@
 
 
 ## Improvements/Additional Features:
-Once the following features gets implemented completely, this project can be considered as almost complete to be used as substitute
+Once the following features gets implemented completely, this project can be considered as almost complete to be used as substitute for other available devices
 
 * Modify the current principle used for finding wind speed, i.e. currently the wind speed is actually an estimation due to the method used for determining speed of sound with temperature and humidity, however this dependency can be eliminated if instead of determining TOF for one direction of a axis, we find TOF for both directions along a axis, in that way we obtain accurate wind speed and sound speed, which in turn can also be used to find the temperature.
 This method was the goal for GSoC 17 but couldn't be completed due to the complexity involved in switching modes of sensors from tx to rx and rx to tx.
