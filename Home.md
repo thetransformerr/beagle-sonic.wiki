@@ -46,4 +46,4 @@ Also if we analyse the requirements of this project, one can find that more than
 * https://github.com/thetransformerr/thetransformerr.github.io/blob/master/GSoC.pdf
 * http://elinux.org/GSoC2017_sonic_anemometer_proposal
 * https://github.com/google/prudaq/wiki
-* 
+* http://journals.ametsoc.org/doi/pdf/10.1175/1520-0450%281963%29002%3C0156%3AACWSAT%3E2.0.CO%3B2
