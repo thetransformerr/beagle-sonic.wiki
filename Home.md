@@ -7,7 +7,12 @@ This page summarises the progress made during the GSOC-2017 and the future prosp
 Anemometer is a device that can measure the wind speed using different types of techniques, one of them involves use of ultrasonic sound waves, known as Sonic Anemometer.In this type, we use Ultrasonic transducers that can transmit and receive waves.Time taken by Sound wave to travel the distance between transmitter and receiver is measured and hence speed of wave along that axis is determined, which actually is the vector sum of speed of sound and speed of wind.
 
 Since speed of sound can be determined using temperature and some assumption for humidity, we can therefore find speed of wind.
-  
+
+## Hardware Used:
+* BeagleBone Black
+* [PRUDAQ](https://github.com/google/prudaq/wiki)
+* [Murata 40kHz tx and rx](Murata 40kHz tx and rx)
+
 ## Final Goal
  A Portable 3D-Sonic Anemometer that can be used in external environments and can deliver result of research  level standard at a rate of 20Hz i.e. provides speed of wind at rate of 20 readings per second.
 
@@ -36,3 +41,10 @@ I would be actively contributing to this project until we achieve the first two 
 If we compare the final cost of our project to commercially available , there is a huge huge difference, therefore once we complete this project at standard level, it can prove very useful to all amateurs, students and anyone interested in weather science.
 
 Also if we analyse the requirements of this project, one can find that more than just algorithms and a single programming language, it requires knowledge of assembly language, Low level C,Python Science, Hardware, circuit formation, and signal processing.It is therefore no wonder that very few projects are present on internet that are open source, they might have created good setup for sonic anemometer but still they are far from commercial anemometers and also if we observe them they were created by highly experienced persons from electronics background, and then too the time involved ranges from one year to five years. However, the time to build them should decrease but one can anticipate minimum of 6 months to create a good and useful anemometer.
+
+## Useful Resources and links:
+
+* https://github.com/thetransformerr/thetransformerr.github.io/blob/master/GSoC.pdf
+* http://elinux.org/GSoC2017_sonic_anemometer_proposal
+* https://github.com/google/prudaq/wiki
+* 
