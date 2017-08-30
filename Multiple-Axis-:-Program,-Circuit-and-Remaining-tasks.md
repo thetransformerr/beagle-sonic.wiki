@@ -5,7 +5,8 @@ Following diagram illustrates the data flow.
 ![Data Flow](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-30%20at%206.29.40%20AM.png)
 
 ## Circuit:
-Following circuit uses pwm output directly, however I feel that some other device like capacitor or something else could be used to improve the efficiency and distortions in connections.
+Following circuit uses pwm output directly, however I feel that some other device like capacitor or something else could be used to improve the efficiency and distortions in connections.Also make suitable changes to this circuit before trying it.
+![temporary circuit](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-08-30%20at%208.31.01%20AM.png)
 
 
 ## Remaining Tasks:
