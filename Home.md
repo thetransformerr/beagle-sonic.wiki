@@ -11,8 +11,7 @@ Since speed of sound can be determined using temperature and some assumption for
 ## Hardware Used:
 * BeagleBone Black
 * [PRUDAQ](https://github.com/google/prudaq/wiki)
-* [Murata 40kHz tx and rx](Murata 40kHz tx and rx)
-
+* [Murata 40kHz tx and rx](http://www.murata.com/en-us/products/productdetail.aspx?cate=cgsubUltrasonicSensors&partno=MA40S4R)
 ## Final Goal
  A Portable 3D-Sonic Anemometer that can be used in external environments and can deliver result of research  level standard at a rate of 20Hz i.e. provides speed of wind at rate of 20 readings per second.
 
