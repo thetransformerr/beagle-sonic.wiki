@@ -27,4 +27,17 @@ In second circuit we use following devices and boards
 3. Capacitor()
 4. Resistors
 5. MA40S4R
- check using oscilloscope if the PWM module is working as expected.Another circuit that is ideal, but not tried by me, is also attached here, which I plan to implement after GSOC.
+
+
+It needs to be built in two parts, One as in following picture, here for tx sensor, we use HC-SR04 board, it needs to be provided trigger, which is done by PWM module, hence the connections are as follows:
+
+
+
+and for other part I have the op amp, but do not have resistors and capacitors, currently might be able to gather them in this week, until then this the circuit, we connect the **output1** to the other channel i.e. 4 of the prudaq and then run the program to check results, the temp is here assumed as 25 celsius.
+
+
+
+
+
+
+ check using oscilloscope if the PWM module is working as expected.
