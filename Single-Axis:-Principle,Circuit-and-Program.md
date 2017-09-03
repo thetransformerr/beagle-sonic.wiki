@@ -37,7 +37,7 @@ unlike the picture, the rx part needs to placed in 15 cm apart in front of HC-SR
 ![circuit setup](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/25e7eafa-3875-45ee-826a-46ffbaa83247.jpeg)
 
 
-and for other part I have the op amp, but do not have resistors and capacitors, currently might be able to gather them in this week, until then this the circuit, we connect the **output** to the other channel i.e. 4 of the prudaq and then run the program to check results, the temp is here assumed as 25 celsius.
+and for other part I have the op amp, but do not have resistors and capacitors currently, but might be able to gather them in this week, until then this the circuit, we connect the **output** to the other channel i.e. 4 of the prudaq and then run the program to check results, the temp is here assumed as 25 celsius.
 
 ![receiver circuit](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/UltrasonicReceiver2.jpg)
 
