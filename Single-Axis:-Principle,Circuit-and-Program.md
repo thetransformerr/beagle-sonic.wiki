@@ -31,6 +31,10 @@ In second circuit we use following devices and boards
 
 It needs to be built in two parts, One as in following picture, here for tx sensor, we use HC-SR04 board, it needs to be provided trigger, which is done by PWM module, hence the connections are as follows:
 
+![setup](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/Screen%20Shot%202017-09-03%20at%203.26.53%20PM.png)
+
+as shown in picture, the rx part needs to placed in 15 cm apart in front of HC-SR04,
+![circuit setup](https://github.com/thetransformerr/beagle-sonic/raw/master/wiki_docs/25e7eafa-3875-45ee-826a-46ffbaa83247.jpeg)
 
 
 and for other part I have the op amp, but do not have resistors and capacitors, currently might be able to gather them in this week, until then this the circuit, we connect the **output1** to the other channel i.e. 4 of the prudaq and then run the program to check results, the temp is here assumed as 25 celsius.
